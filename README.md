@@ -90,8 +90,6 @@ fakenews-classification/
     # Install requirements
     pip install -r requirements.txt
     ```
-# Install requirements
-pip install -r requirements.txt
 3. **Run the Streamlit App:**
    ```bash
    cd app 
@@ -103,6 +101,15 @@ pip install -r requirements.txt
 ---
 
 ## 📸 Screenshots
+
+### Home Page
+![Home Page](app/home.png)
+
+### About the project
+![About the Project](app/about.png)
+
+### Prediction Page
+![Demo](app/Demo.png)
 
 ---
 
