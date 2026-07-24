@@ -103,13 +103,13 @@ fakenews-classification/
 ## 📸 Screenshots
 
 ### Home Page
-![Home Page](app/home.png)
+![Home Page](app/screenshots/home.png)
 
 ### About the project
-![About the Project](app/about.png)
+![About the Project](app/screenshots/about.png)
 
 ### Prediction Page
-![Demo](app/Demo.png)
+![Demo](app/screenshots/Demo.png)
 
 ---
 
