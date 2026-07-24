@@ -61,3 +61,69 @@ fakenews-classification/
 ├── data/                 # Sample data and label mappings
 ├── README.md
 └── requirements.txt
+```
+---
+
+## 🛠️ Installation & Usage
+
+### Prerequisites
+* **Python**: `3.8` or higher
+* **Git**
+
+### Step-by-Step Guide
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/AlfaKoder/fakenews-classification.git](https://github.com/AlfaKoder/fakenews-classification.git)
+   cd fakenews-classification
+   ```
+2. **Create a virtual environment and install dependencies:**
+   
+3. **Run the Streamlit App:**
+   
+4. **Access the Web Interface:**
+   
+
+---
+
+## 📸 Screenshots
+
+---
+
+## 👥 Team & Credits
+
+This project was developed as part of the **DataScientest Bootcamp (July 2023 cohort)**.
+
+### Developers
+
+* **Amer Osmanovic** – [LinkedIn](https://www.google.com/search?q=https://www.linkedin.com/in/amer-osmanovic/) | [GitHub](https://www.google.com/search?q=https://github.com/AlfaKoder)
+* **Ronny Storch** – [LinkedIn](https://www.google.com/search?q=https://www.linkedin.com/in/ronny-storch/)
+* **Dr. Elisa Hofmann** – [LinkedIn](https://www.google.com/search?q=https://www.linkedin.com/in/elisa-hofmann/)
+
+### Mentor
+
+* **Sarah Le Net**
+
+---
+
+## 📚 References
+
+### 1. NELA-GT-2022 Dataset
+Gruppi, M., Horne, B. D., & Adalı, S. (2023). *NELA-GT-2022: A Large Multi-Labelled News Dataset for The Study of Misinformation in News Articles*. Harvard Dataverse, V4.
+[Dataset Link](https://www.google.com/search?q=https://dataverse.harvard.edu/dataset.xhtml%3FpersistentId%3Ddoi:10.7910/DVN/1FF2ZS)
+
+### 2. Media Bias / Fact Check (MBFC)
+
+Fact-checking and source reliability ratings.
+[MBFC Website](https://mediabiasfactcheck.com/)
+
+### 3. Climate Misinformation Context
+Stockholm Resilience Centre.
+[Resource Link](https://www.stockholmresilience.org/)
+
+---
+
+## ⚠️ Disclaimer
+
+This application is strictly for educational and demonstration purposes. While it leverages trained Machine Learning algorithms to identify patterns in text, no model is 100% accurate. Users should always exercise critical thinking and verify information across multiple trusted sources.
+
