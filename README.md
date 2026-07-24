@@ -78,11 +78,27 @@ fakenews-classification/
    cd fakenews-classification
    ```
 2. **Create a virtual environment and install dependencies:**
-   
+   ```bash
+   # On Linux/macOS
+    python3 -m venv venv
+    source venv/bin/activate
+
+    # On Windows
+    python -m venv venv
+    venv\Scripts\activate
+
+    # Install requirements
+    pip install -r requirements.txt
+    ```
+# Install requirements
+pip install -r requirements.txt
 3. **Run the Streamlit App:**
-   
+   ```bash
+   cd app 
+   streamlit run FakeNewsDetection_Streamlit.py
+   ```
 4. **Access the Web Interface:**
-   
+   The application will automatically open in your default browser at `http://localhost:8501`. Paste any news title and content to test the classifier in real-time!
 
 ---
 
